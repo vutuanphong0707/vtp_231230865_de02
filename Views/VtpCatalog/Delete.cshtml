@@ -1,0 +1,11 @@
+﻿@model vtp_231230865_de02.Models.VtpCatalog
+
+<h2>Xóa sản phẩm</h2>
+
+<p>Bạn có chắc muốn xóa sản phẩm <strong>@Model.VtpCateName</strong> không?</p>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="VtpId" />
+    <button type="submit" class="btn btn-danger">Xóa</button>
+    <a asp-action="Index" class="btn btn-secondary">Hủy</a>
+</form>

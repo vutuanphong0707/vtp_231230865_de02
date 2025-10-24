@@ -1,0 +1,28 @@
+﻿@{
+    ViewData["Title"] = "VtpHome";
+}
+
+<h2>@ViewData["Title"]</h2>
+
+<p>Chào mừng bạn đến với VtpHome! Đây là trang chính cho VtpHome.</p>
+
+<div class="row mt-4">
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Danh sách sản phẩm</h5>
+                <p class="card-text">Xem tất cả sản phẩm hiện có trong Catalog.</p>
+                <a asp-controller="VtpCatalog" asp-action="Index" class="btn btn-primary">Xem</a>
+            </div>
+        </div>
+    </div>
+    <div class="col-md-4">
+        <div class="card">
+            <div class="card-body">
+                <h5 class="card-title">Thêm sản phẩm mới</h5>
+                <p class="card-text">Thêm sản phẩm mới vào Catalog.</p>
+                <a asp-controller="VtpCatalog" asp-action="Create" class="btn btn-success">Thêm mới</a>
+            </div>
+        </div>
+    </div>
+</div>

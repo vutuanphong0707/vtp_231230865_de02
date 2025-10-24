@@ -1,0 +1,22 @@
+﻿@model vtp_231230865_de02.Models.VtpCatalog
+
+<h2>Chi tiết sản phẩm</h2>
+
+<div>
+    <p><strong>ID:</strong> @Model.VtpId</p>
+    <p><strong>Tên:</strong> @Model.VtpCateName</p>
+    <p><strong>Giá:</strong> @Model.VtpCatePrice</p>
+    <p><strong>Số lượng:</strong> @Model.VtpCateQty</p>
+    <p><strong>Kích hoạt:</strong> @(Model.VtpCateActive ? "Có" : "Không")</p>
+    <p>
+        @if (!string.IsNullOrEmpty(Model.VtpPicture))
+        {
+            <img src="~/images/@Model.VtpPicture" width="150" />
+        }
+    </p>
+</div>
+
+<p>
+    <a asp-action="Edit" asp-route-id="@Model.VtpId" class="btn btn-warning">Sửa</a>
+    <a asp-action="Index" class="btn btn-secondary">Quay lại</a>
+</p>
